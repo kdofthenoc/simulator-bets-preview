@@ -200,6 +200,59 @@
   .sb-stage-plays{scroll-behavior:auto!important}
   .sb-stage-subtab,.sb-reel-btn,.market-matchup-clickable{transition:none!important}
 }
+
+/* Hero & Stage Foreground Copy Readability — clear separation below unclipped depth words */
+.vc-trailer-depth-layer{top:0;padding-top:4px;overflow-x:clip;overflow-y:visible}
+.vc-trailer-depth-word{font-size:clamp(3.2rem,10.5vw,9.2rem);line-height:1.08;padding-top:.1em;padding-bottom:.04em;opacity:.46}
+.vc-trailer-grid{padding-top:clamp(72px,9.8vw,132px)}
+.sb-stage-cinema-banner{padding-top:clamp(54px,7.8vw,108px)}
+.sb-stage-depth-word{font-size:clamp(2.4rem,8.2vw,7.2rem);line-height:1.08;padding-top:.1em;padding-bottom:.04em;opacity:.52}
+.vc-roster-depth-word,.vc-entry-depth-word{font-size:clamp(3rem,10vw,8.8rem);opacity:.4}
+.vc-roster-section .vc-fullscreen-inner,.vc-entry-section .vc-fullscreen-inner{padding-top:clamp(52px,7vw,96px)}
+@media(max-width:720px){
+  .vc-trailer-depth-word{font-size:clamp(2.2rem,11vw,3.6rem)}
+  .vc-trailer-grid{padding-top:clamp(46px,13vw,66px)}
+  .sb-stage-depth-word{font-size:clamp(2rem,10vw,3.2rem)}
+  .sb-stage-cinema-banner{padding-top:clamp(38px,11vw,56px)}
+  .vc-roster-depth-word,.vc-entry-depth-word{font-size:clamp(2.2rem,10.5vw,3.5rem)}
+  .vc-roster-section .vc-fullscreen-inner,.vc-entry-section .vc-fullscreen-inner{padding-top:clamp(36px,10vw,54px)}
+}
+
+/* Real Broadcast Scoreboard for all 5 sports */
+.sb-scoreboard{display:flex;flex-direction:column;gap:10px;padding:12px 14px;border-radius:10px;background:var(--surface,#140b2d);border:1px solid var(--app-hairline-strong,rgba(226,212,240,.24));color:var(--text,#fff7fb)}
+.sb-scoreboard-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-bottom:8px;border-bottom:1px solid var(--app-hairline,rgba(226,212,240,.14));font-size:.78rem;letter-spacing:.04em;text-transform:uppercase}
+.sb-scoreboard-period{font-weight:700;color:var(--volt-text,#72f6ff)}
+.sb-scoreboard-period.is-final{color:var(--sunset-gold,#ffd166)}
+.sb-scoreboard-remaining{font-weight:600;color:var(--text-muted,#e2d4f0);font-variant-numeric:tabular-nums}
+.sb-scoreboard-main{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px}
+.sb-scoreboard-side{display:flex;align-items:center;gap:10px;min-width:0;padding:8px 10px;border-radius:8px;background:rgba(7,3,18,.48);border-left:3px solid var(--team-accent,#ff2e93)}
+.sb-scoreboard-side--home{justify-content:flex-end;text-align:right;border-left:none;border-right:3px solid var(--team-accent,#00f0ff)}
+.sb-scoreboard-side.is-leading{background:rgba(0,240,255,.08)}
+.sb-scoreboard-score{font-family:var(--font-display);font-size:clamp(1.6rem,2.8vw,2.2rem);line-height:1;letter-spacing:.02em;color:var(--text,#fff7fb);font-variant-numeric:tabular-nums;margin-left:auto}
+.sb-scoreboard-side--home .sb-scoreboard-score{margin-left:0;margin-right:auto}
+.sb-scoreboard-side.is-leading .sb-scoreboard-score{color:var(--sunset-gold,#ffd166)}
+.sb-scoreboard-mid{display:flex;flex-direction:column;align-items:center;gap:2px;padding:0 4px}
+.sb-scoreboard-vs{font-size:.72rem;font-weight:800;letter-spacing:.1em;color:var(--text-subtle,#b5a2ce);text-transform:uppercase}
+.sb-scoreboard-clock{font-size:.76rem;font-weight:700;color:var(--volt-text,#72f6ff);white-space:nowrap;font-variant-numeric:tabular-nums}
+.sb-linescore-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:6px;border:1px solid var(--app-hairline,rgba(226,212,240,.14));background:rgba(7,3,18,.55)}
+.sb-linescore{width:100%;border-collapse:collapse;font-size:.78rem;font-variant-numeric:tabular-nums}
+.sb-linescore th,.sb-linescore td{padding:5px 7px;text-align:center;border-bottom:1px solid rgba(226,212,240,.08);white-space:nowrap}
+.sb-linescore tbody tr:last-child td{border-bottom:none}
+.sb-linescore th{font-size:.7rem;font-weight:700;color:var(--text-subtle,#b5a2ce);letter-spacing:.04em}
+.sb-linescore .sb-ls-team{text-align:left;font-weight:700;color:var(--text,#fff7fb);padding-left:10px}
+.sb-ls-dot{display:inline-block;width:7px;height:7px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.sb-linescore .sb-ls-tot{font-weight:800;color:var(--text,#fff7fb);background:rgba(255,255,255,.04);padding-right:10px}
+.sb-linescore tr.is-leading .sb-ls-tot{color:var(--sunset-gold,#ffd166)}
+.sb-linescore th.is-current,.sb-linescore td.is-current{color:var(--volt-text,#72f6ff);background:rgba(0,240,255,.1);font-weight:700}
+.sb-scoreboard-progress{height:4px;border-radius:999px;background:rgba(226,212,240,.12);overflow:hidden}
+.sb-scoreboard-progress-fill{height:100%;background:var(--neon-cyan,#00f0ff);transition:width var(--dur-fast,140ms) var(--ease-out-quart,ease-out)}
+@media(max-width:640px){
+  .sb-scoreboard{padding:10px}
+  .sb-scoreboard-main{grid-template-columns:minmax(0,1fr);gap:6px}
+  .sb-scoreboard-mid{flex-direction:row;justify-content:center;gap:8px;padding:2px 0}
+  .sb-scoreboard-side--home{flex-direction:row-reverse;justify-content:flex-start;text-align:left;border-right:none;border-left:3px solid var(--team-accent,#00f0ff)}
+  .sb-scoreboard-side--home .sb-scoreboard-score{margin-right:0;margin-left:auto}
+}
 </style>
 </head>
   <body>
@@ -296,6 +349,31 @@ ${W}`}class pS extends Error{constructor({message:p,code:e,cause:k,name:q}){var 
   if(c.sport==="NFL")return`Drive ${idx+1} of ${tot} (${Math.floor(tot/2)}/team)`;
   if(c.sport==="NBA")return`Segment ${idx+1} of ${tot} (${cur.clock})`;
   return`${cur.clock} (${idx+1} of ${tot})`;
+}
+function sbBoard(sport,tl,safeIdx){
+  const tot=tl.length,cur=tl[safeIdx]||tl[0],isFinal=safeIdx>=tot-1,rem=Math.max(0,tot-1-safeIdx);
+  const s=String(sport||"NBA").toUpperCase();
+  const unit=s==="NFL"?(rem===1?"drive":"drives"):s==="MLB"?(rem===1?"half-inning":"half-innings"):s==="UFC"?(rem===1?"exchange":"exchanges"):(rem===1?"segment":"segments");
+  const remLabel=isFinal?"0 left · FINAL":`${rem} ${unit} left`;
+  const getKey=c=>{
+    const str=String(c||"");
+    if(s==="NBA"||s==="NFL"){const m=str.match(/Q([1-4])/i);return m?`Q${m[1]}`:"Q1"}
+    if(s==="MLB"){const m=str.match(/(\d+)/);return m?m[1]:"1"}
+    if(s==="NHL"){if(/OT/i.test(str))return"OT";const m=str.match(/P([1-3])/i);return m?`P${m[1]}`:"P1"}
+    if(s==="UFC"){const m=str.match(/R([1-5])/i);return m?`R${m[1]}`:"R1"}
+    return"P1";
+  };
+  const cols=s==="NBA"||s==="NFL"?["Q1","Q2","Q3","Q4"]:s==="MLB"?["1","2","3","4","5","6","7","8","9"]:s==="NHL"?(tl.some(x=>/OT/i.test(String(x.clock||"")))?["P1","P2","P3","OT"]:["P1","P2","P3"]):["R1","R2","R3","R4","R5"];
+  const totHdr=s==="MLB"?"R":s==="UFC"?"PTS":"T";
+  const aMap={},hMap={},seen=new Set;
+  let prevA=0,prevH=0;
+  for(let i=0;i<=safeIdx;i+=1){
+    const item=tl[i],k=getKey(item.clock),da=Math.max(0,Number(item.away||0)-prevA),dh=Math.max(0,Number(item.home||0)-prevH);
+    seen.add(k),aMap[k]=(aMap[k]||0)+da,hMap[k]=(hMap[k]||0)+dh,prevA=Number(item.away||0),prevH=Number(item.home||0);
+  }
+  const activeKey=getKey(cur.clock);
+  const periodLabel=isFinal?"FINAL":(s==="NBA"||s==="NFL"?`Quarter ${activeKey.slice(1)} · ${cur.clock}`:s==="MLB"?`${cur.clock} Inning`:s==="NHL"?(activeKey==="OT"?`Overtime · ${cur.clock}`:`Period ${activeKey.slice(1)} · ${cur.clock}`):`Round ${activeKey.slice(1)} · ${cur.clock}`);
+  return{cols,totHdr,aMap,hMap,seen,activeKey,periodLabel,remLabel,rem,isFinal,pct:tot>1?Math.round((safeIdx+1)/tot*100):100};
 }
 function nb({matchups:a=[],activeId:p,onSelectId:e,calm:k=!1,onSimulateResult:q,compactHeader:ch=!1}){
   const J=E.useMemo(()=>Array.isArray(a)&&a.length>0?a.map((L,F)=>qA(L,F)):ii.map((L,F)=>qA(L,F)),[a]),
@@ -459,26 +537,54 @@ function nb({matchups:a=[],activeId:p,onSelectId:e,calm:k=!1,onSimulateResult:q,
     ]}),
     K.jsxs("div",{className:"sb-stage-body",children:[
       K.jsxs("div",{className:"sb-stage-arena-col",children:[
-        K.jsxs("div",{className:"sb-stage-scorebug",children:[
-          K.jsxs("div",{className:"sb-stage-team-pill",children:[
-            c.away.thumbPath?K.jsx("img",{src:c.away.thumbPath,alt:`${c.away.era} ${c.away.playerName}`,className:"sb-stage-team-thumb",style:{"--team-accent":c.away.color,objectPosition:c.away.focalPoint}}):K.jsxs("span",{className:"sb-stage-jersey-num",style:{"--team-accent":c.away.color},children:["#",c.away.jerseyNumber]}),
-            K.jsxs("div",{className:"sb-stage-team-meta",children:[
-              K.jsxs("span",{className:"sb-stage-team-era",children:[c.away.era," ",c.away.playerName]}),
-              K.jsx("span",{className:"sb-stage-team-name",children:c.away.shortName})
+        (()=>{const bd=sbBoard(c.sport,tl,safeIdx),aLead=Number(w.away)>Number(w.home),hLead=Number(w.home)>Number(w.away);return K.jsxs("section",{className:"sb-scoreboard","aria-label":`${c.sport} live scoreboard`,children:[
+          K.jsxs("div",{className:"sb-scoreboard-bar",children:[
+            K.jsxs("span",{className:`sb-scoreboard-period${bd.isFinal?" is-final":""}`,children:[c.sport," · ",bd.periodLabel]}),
+            K.jsxs("span",{className:"sb-scoreboard-remaining num",children:[bd.remLabel," · ",safeIdx+1,"/",tot]})
+          ]}),
+          K.jsxs("div",{className:"sb-scoreboard-main",children:[
+            K.jsxs("div",{className:`sb-scoreboard-side${aLead?" is-leading":""}`,style:{"--team-accent":c.away.color},children:[
+              c.away.thumbPath?K.jsx("img",{src:c.away.thumbPath,alt:`${c.away.era} ${c.away.playerName}`,className:"sb-stage-team-thumb",style:{"--team-accent":c.away.color,objectPosition:c.away.focalPoint}}):K.jsxs("span",{className:"sb-stage-jersey-num",style:{"--team-accent":c.away.color},children:["#",c.away.jerseyNumber]}),
+              K.jsxs("div",{className:"sb-stage-team-meta",children:[
+                K.jsxs("span",{className:"sb-stage-team-era",children:[c.away.era," ",c.away.playerName]}),
+                K.jsx("span",{className:"sb-stage-team-name",children:c.away.shortName})
+              ]}),
+              K.jsx("span",{className:"sb-scoreboard-score num",children:K.jsx(Qk,{value:w.away,duration:260})})
+            ]}),
+            K.jsxs("div",{className:"sb-scoreboard-mid",children:[
+              K.jsx("span",{className:"sb-scoreboard-vs",children:bd.isFinal?"FINAL":"VS"}),
+              K.jsx("span",{className:"sb-scoreboard-clock num",children:w.clock})
+            ]}),
+            K.jsxs("div",{className:`sb-scoreboard-side sb-scoreboard-side--home${hLead?" is-leading":""}`,style:{"--team-accent":c.home.color},children:[
+              K.jsx("span",{className:"sb-scoreboard-score num",children:K.jsx(Qk,{value:w.home,duration:260})}),
+              K.jsxs("div",{className:"sb-stage-team-meta",children:[
+                K.jsxs("span",{className:"sb-stage-team-era",children:[c.home.era," ",c.home.playerName]}),
+                K.jsx("span",{className:"sb-stage-team-name",children:c.home.shortName})
+              ]}),
+              c.home.thumbPath?K.jsx("img",{src:c.home.thumbPath,alt:`${c.home.era} ${c.home.playerName}`,className:"sb-stage-team-thumb",style:{"--team-accent":c.home.color,objectPosition:c.home.focalPoint}}):K.jsxs("span",{className:"sb-stage-jersey-num",style:{"--team-accent":c.home.color},children:["#",c.home.jerseyNumber]})
             ]})
           ]}),
-          K.jsxs("div",{className:"sb-stage-score-center",children:[
-            K.jsxs("span",{className:"sb-stage-score-digits",children:[K.jsx(Qk,{value:w.away,duration:340})," - ",K.jsx(Qk,{value:w.home,duration:340})]}),
-            K.jsx("span",{className:"sb-stage-clock",children:w.clock})
-          ]}),
-          K.jsxs("div",{className:"sb-stage-team-pill sb-stage-team-pill--home",children:[
-            K.jsxs("div",{className:"sb-stage-team-meta",children:[
-              K.jsxs("span",{className:"sb-stage-team-era",children:[c.home.era," ",c.home.playerName]}),
-              K.jsx("span",{className:"sb-stage-team-name",children:c.home.shortName})
-            ]}),
-            c.home.thumbPath?K.jsx("img",{src:c.home.thumbPath,alt:`${c.home.era} ${c.home.playerName}`,className:"sb-stage-team-thumb",style:{"--team-accent":c.home.color,objectPosition:c.home.focalPoint}}):K.jsxs("span",{className:"sb-stage-jersey-num",style:{"--team-accent":c.home.color},children:["#",c.home.jerseyNumber]})
-          ]})
-        ]}),
+          K.jsx("div",{className:"sb-linescore-wrap",children:K.jsxs("table",{className:"sb-linescore num","aria-label":"Period-by-period box score",children:[
+            K.jsx("thead",{children:K.jsxs("tr",{children:[
+              K.jsx("th",{className:"sb-ls-team",children:"TEAM"}),
+              bd.cols.map(col=>K.jsx("th",{className:col===bd.activeKey&&!bd.isFinal?"is-current":void 0,children:col},col)),
+              K.jsx("th",{className:"sb-ls-tot",children:bd.totHdr})
+            ]})}),
+            K.jsxs("tbody",{children:[
+              K.jsxs("tr",{className:aLead?"is-leading":void 0,children:[
+                K.jsxs("td",{className:"sb-ls-team",children:[K.jsx("span",{className:"sb-ls-dot",style:{backgroundColor:c.away.color},"aria-hidden":"true"}),c.away.abbrev]}),
+                bd.cols.map(col=>K.jsx("td",{className:col===bd.activeKey&&!bd.isFinal?"is-current":void 0,children:bd.seen.has(col)?bd.aMap[col]??0:"—"},`a-${col}`)),
+                K.jsx("td",{className:"sb-ls-tot",children:w.away})
+              ]}),
+              K.jsxs("tr",{className:hLead?"is-leading":void 0,children:[
+                K.jsxs("td",{className:"sb-ls-team",children:[K.jsx("span",{className:"sb-ls-dot",style:{backgroundColor:c.home.color},"aria-hidden":"true"}),c.home.abbrev]}),
+                bd.cols.map(col=>K.jsx("td",{className:col===bd.activeKey&&!bd.isFinal?"is-current":void 0,children:bd.seen.has(col)?bd.hMap[col]??0:"—"},`h-${col}`)),
+                K.jsx("td",{className:"sb-ls-tot",children:w.home})
+              ]})
+            ]})
+          ]})}),
+          K.jsx("div",{className:"sb-scoreboard-progress","aria-hidden":"true",children:K.jsx("div",{className:"sb-scoreboard-progress-fill",style:{width:`${bd.pct}%`}})})
+        ]})})(),
         K.jsxs("div",{className:"sb-stage-prob-bar-wrap",children:[
           K.jsxs("div",{className:"sb-stage-prob-labels",children:[
             K.jsxs("span",{children:[c.away.abbrev," ",K.jsx(Qk,{value:_,duration:360}),"%"]}),
